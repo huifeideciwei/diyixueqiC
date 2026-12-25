@@ -170,6 +170,7 @@
     <ClCompile Include="12.17.1.c" />
     <ClCompile Include="12.17.2.c" />
     <ClCompile Include="12.17.3.c" />
+    <ClCompile Include="12.25.c" />
     <ClCompile Include="12.3.c" />
     <ClCompile Include="12.4.1.c" />
     <ClCompile Include="12.9.1.c" />
